@@ -1,4 +1,4 @@
-﻿# GMessageBox — modal dialog window widget (GTKmm 4)
+﻿# Modal dialog window widget (GTKmm 4)
 
 `GMessageBox` is designed for showing modal messages with an icon and a set of buttons. It allows obtaining the user's response as the pressed button either by blocking the thread (`ShowSync`) or without blocking it (`ShowAsync`).
 
@@ -153,3 +153,5 @@ box.SetButtonText(GMessageBox::Button::Cancel, "Abbrechen");
 
 box.ShowSync(parent, "Bereit", "Einstellungen angewendet");
 ```
+
+Good luck! :-)
