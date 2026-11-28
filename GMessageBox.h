@@ -96,6 +96,26 @@ private:
 	bool IsCloseEnable() const;
 };
 
+struct GMessageBoxWarning : GMessageBox
+{
+	GMessageBoxWarning() : GMessageBox(Icon::Warning) {}
+	GMessageBoxWarning(const std::vector<Button>& buttons) : GMessageBox(Icon::Warning, buttons) {}
+	GMessageBoxWarning(std::vector<Button>&& buttons) : GMessageBox(Icon::Warning, std::move(buttons)) {}
+};
+
+struct GMessageBoxError : GMessageBox
+{
+	GMessageBoxError() : GMessageBox(Icon::Error) {}
+	GMessageBoxError(const std::vector<Button>& buttons) : GMessageBox(Icon::Error, buttons) {}
+	GMessageBoxError(std::vector<Button>&& buttons) : GMessageBox(Icon::Error, std::move(buttons)) {}
+};
+struct GMessageBoxQuestion : GMessageBox
+{
+	GMessageBoxQuestion() : GMessageBox(Icon::Question) {}
+	GMessageBoxQuestion(const std::vector<Button>& buttons) : GMessageBox(Icon::Question, buttons) {}
+	GMessageBoxQuestion(std::vector<Button>&& buttons) : GMessageBox(Icon::Question, std::move(buttons)) {}
+};
+
 
 
 inline GMessageBox::GMessageBox(Icon icon) :

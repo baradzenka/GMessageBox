@@ -104,7 +104,7 @@ box.ShowAsync(parent, "Confirmation", "Save changes?",
 ### Custom button set
 
 ```cpp
-GMessageBox box(GMessageBox::Icon::Error);
+GMessageBoxError box;
 box.SetButtons({GMessageBox::Button::Abort,
     GMessageBox::Button::Retry, GMessageBox::Button::Ignore});
 // this is equivalent to:
@@ -133,7 +133,7 @@ GMessageBox::Button btn = box.ShowSync(parent, "Net", "Try again?");
 ### Customizing appearance
 
 ```cpp
-GMessageBox box(GMessageBox::Icon::Warning, {GMessageBox::Button::Ok});
+GMessageBoxWarning box({GMessageBox::Button::Ok,GMessageBox::Button::Cancel});
 box.SetPadding(20).SetRowsGap(16)
    .SetIconSize(48).SetIconTextGap(14)
    .SetMaxWidthChars(60)   // <--
